@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Canal - Telegram</title>
+    <style>
+        /* Estilos generales */
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Barra superior */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 32px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 18px;
+            color: #0f172a;
+        }
+
+        .logo-icon {
+            background-color: #24A1DE;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header-pill {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border: 1px solid #e2e8f0;
+            border-radius: 20px;
+            font-size: 13px;
+            color: #475569;
+            font-weight: 500;
+        }
+
+        .dot {
+            width: 7px;
+            height: 7px;
+            background-color: #24A1DE;
+            border-radius: 50%;
+        }
+
+        /* Contenido central */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        .top-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: #e0f2fe;
+            color: #0284c7;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        .subtitle {
+            color: #24A1DE;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 32px;
+            line-height: 1.2;
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0 0 28px 0;
+        }
+
+        /* Botón principal */
+        .cta-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            background-color: #24A1DE;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 16px 24px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(36, 161, 222, 0.35);
+            transition: background-color 0.2s, transform 0.1s;
+            box-sizing: border-box;
+        }
+
+        .cta-button:hover {
+            background-color: #1d8ec4;
+            transform: translateY(-1px);
+        }
+
+        .helper-text {
+            font-size: 12px;
+            color: #64748b;
+            margin-top: 12px;
+            margin-bottom: 32px;
+        }
+
+        /* Tarjeta informativa */
+        .info-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 18px 20px;
+            text-align: left;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .lock-box {
+            background-color: #f0f9ff;
+            color: #24A1DE;
+            padding: 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .info-card h3 {
+            margin: 0 0 4px 0;
+            font-size: 14px;
+            color: #0f172a;
+        }
+
+        .info-card p {
+            margin: 0;
+            font-size: 13px;
+            color: #64748b;
+            line-height: 1.4;
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+                </svg>
+            </div>
+            <span>MiComunidad</span>
+        </div>
+        <div class="header-pill">
+            <span class="dot"></span>
+            Acceso directo
+        </div>
+    </header>
+
+    <main>
+        <div class="top-badge">✓ Canal oficial verificado</div>
+        
+        <div class="subtitle">MICOMUNIDAD · TELEGRAM</div>
+        <h1>Contenido exclusivo para miembros</h1>
+
+        <!-- Cambia el href por el enlace de tu canal -->
+        <a href="https://t.me" target="_blank" class="cta-button">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+            </svg>
+            Unirme al canal
+        </a>
+        <div class="helper-text">Haz clic para abrir directamente en la aplicación</div>
+
+        <div class="info-card">
+            <div class="lock-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+            </div>
+            <div>
+                <h3>Acceso discreto</h3>
+                <p>Telegram no muestra tu número de teléfono a otros miembros.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Comunidad oficial · Funciona con la app de Telegram
+    </footer>
+
+</body>
+</html>
